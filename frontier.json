@@ -1,0 +1,12 @@
+{
+  "slug": "chicago-audit",
+  "nodeId": "chicago-audit",
+  "title": "Chicago spending audit",
+  "shortLabel": "Chicago audit",
+  "question": "Where does Chicago's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-chicago-audit",
+  "benchmarkToolsSha": null
+}
