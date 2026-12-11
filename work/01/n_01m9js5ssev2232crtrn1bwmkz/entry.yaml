@@ -1,0 +1,13 @@
+{
+  "id": "n_01m9js5ssev2232crtrn1bwmkz",
+  "parent": "chicago-audit",
+  "kind": "result",
+  "title": "O'Hare shuttle-bus contract bid for 10 years and $46M ran 18.5 years and paid $207M without a new bid",
+  "run": {
+    "cmd": [
+      "python3",
+      "run.py"
+    ]
+  },
+  "claimedState": "supported"
+}

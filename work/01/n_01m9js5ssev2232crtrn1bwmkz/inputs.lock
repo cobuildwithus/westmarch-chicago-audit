@@ -1,0 +1,20 @@
+[
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.cityofchicago.org/resource/rsxa-ify5.json?purchase_order_contract_number=15304&$order=revision_number&$limit=1000",
+    "sha256": "207c3b7bf108e5e69036dc50a56d72b4f7a935f5576271bfd3c7dfad5c863723",
+    "fetchReceiptId": "d7c6e8e362a8bf17509e5ecb7e7f4742db8c4e7d6f129a6262d26bf51dba6722"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.cityofchicago.org/resource/s4vu-giwb.json?contract_number=15304&$order=voucher_number,check_date,amount&$limit=5000",
+    "sha256": "2f1f09903fcad5d7a16d6eda76ec8a44d82c01a5e9b0c0cfeea85f33d2009ce4",
+    "fetchReceiptId": "5820763f8b359b6f35b6a3f431a541999aa63d70a8e3e52a01f4da86fa05f357"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.cityofchicago.org/resource/rsxa-ify5.json?$where=department='CHICAGO DEPARTMENT OF AVIATION' AND upper(purchase_order_description) like '%25SHUTTLE%25'&$order=purchase_order_contract_number,revision_number&$limit=1000",
+    "sha256": "ca5752f094fc24cb49bfd7e482aa02a774fe5ab8174f39997fc69632714f73ec",
+    "fetchReceiptId": "4a1604375f4fbf4c1894eccafd34a9cbbe4f291e006f6e726211eb6004fe19cc"
+  }
+]
