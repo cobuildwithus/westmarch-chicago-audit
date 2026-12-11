@@ -1,0 +1,12 @@
+{
+  "id": "n_01m9jqq0f8yaddhzx2njmdeq14",
+  "parent": "chicago-audit",
+  "kind": "result",
+  "title": "Water Department's sewer-debris hauling contract bid at $16.8M has grown to $104.2M without its end date changing",
+  "run": {
+    "cmd": [
+      "python3",
+      "run.py"
+    ]
+  }
+}

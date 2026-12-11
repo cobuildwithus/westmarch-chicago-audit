@@ -1,0 +1,8 @@
+[
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.cityofchicago.org/resource/rsxa-ify5.json?$select=purchase_order_contract_number,revision_number,specification_number,purchase_order_description,contract_type,procurement_type,start_date,end_date,approval_date,department,vendor_name,vendor_id,award_amount&$where=purchase_order_contract_number%20in(%27194860%27,%2728455%27)&$order=purchase_order_contract_number,approval_date&$limit=1000",
+    "sha256": "220d9a9b489b402707ebb3d9e2573ffb4eeff5d82abad5974704dc81e4db5e62",
+    "fetchReceiptId": "4fb9a471c5df9fd5689c0a587ad18883efef05605e835428740a08e70b3f0ac5"
+  }
+]
