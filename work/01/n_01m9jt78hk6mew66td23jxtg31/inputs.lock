@@ -1,0 +1,32 @@
+[
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.cityofchicago.org/resource/rsxa-ify5.json?purchase_order_contract_number=28009&$order=revision_number&$limit=1000",
+    "sha256": "c33e1cc98a7d0e380b924acb3aaf5ba4c50849668ad9651b03075bda8b163b21",
+    "fetchReceiptId": "6b613a068acdd92cfe90145f038cc2ef7d9eeee7cecf440ea57650f6366a2eb5"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.cityofchicago.org/resource/s4vu-giwb.json?contract_number=28009&$order=voucher_number,check_date,amount&$limit=5000",
+    "sha256": "d3a004172e5c5c86036257d53c1079623f055a348aa4e63f32a03d574151d4c1",
+    "fetchReceiptId": "87958e676bea7bb6d3398cb0376d19f6db2087abb8d618e91cecc8b29d6cee37"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.cityofchicago.org/resource/s4vu-giwb.json?$where=contract_number in('28635','278847')&$order=voucher_number,check_date,amount&$limit=5000",
+    "sha256": "07c19a2abc7a24f2dc1f92480fe3e3c642a9b9cfaa550eb93af72cc41a2d8655",
+    "fetchReceiptId": "8d3bce3a49ee8c8fff504f2e02b8862761abf706d9355c2dc483e4373b2010cd"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.cityofchicago.org/resource/rsxa-ify5.json?$where=upper(purchase_order_description) like '%25RED LIGHT%25' OR upper(purchase_order_description) like '%25SPEED ENFORCEMENT%25' OR upper(purchase_order_description) like '%25AUTOMATED ENFORCEMENT%25'&$order=approval_date,purchase_order_contract_number,revision_number&$limit=1000",
+    "sha256": "eed711a0767fc4278f012bac11de85bf24cea7025500c307b71db7638e692094",
+    "fetchReceiptId": "07e0ebbf279f940b9cb68f50be84fbf3d00b3fe198964d8eda28e44a6f61b618"
+  },
+  {
+    "archiveId": "https",
+    "canonicalId": "https://data.cityofchicago.org/resource/rsxa-ify5.json?specification_number=114026&$order=purchase_order_contract_number,revision_number&$limit=1000",
+    "sha256": "be7700358f095730d4d5e48030ed377284efc0f657ec328577ba3cbadaa3162d",
+    "fetchReceiptId": "ee6d1310272a8df72ddeef1c9eb057537cef0f16b675304e4a9750156da872f9"
+  }
+]

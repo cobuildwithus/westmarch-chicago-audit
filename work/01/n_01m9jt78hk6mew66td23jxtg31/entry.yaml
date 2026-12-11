@@ -1,0 +1,13 @@
+{
+  "id": "n_01m9jt78hk6mew66td23jxtg31",
+  "parent": "chicago-audit",
+  "kind": "result",
+  "title": "Chicago's speed-camera contract was bid once in 2013 for 5 years and $67M; it now runs to 2030 at $142.5M with no new bid",
+  "run": {
+    "cmd": [
+      "python3",
+      "run.py"
+    ]
+  },
+  "claimedState": "supported"
+}
