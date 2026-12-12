@@ -1,0 +1,17 @@
+{
+  "id": "n_01m9nzgvx4cxwjapzft6308avn",
+  "parent": "chicago-audit",
+  "kind": "result",
+  "title": "Negative contract awards appear only on revisions in two Chicago departments",
+  "targets": [
+    "uri:chicago-audit:contracts"
+  ],
+  "run": {
+    "cmd": [
+      "python3",
+      "run.py"
+    ],
+    "image": "docker.io/library/python@sha256:44cf1793efa7c7a476bb0f2cff81443f4a072c90c1cb127e2924933daa3e8c64"
+  },
+  "claimedState": "ruled_out"
+}

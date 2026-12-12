@@ -1,0 +1,12 @@
+Chicago’s Aviation and Transportation departments recorded 35 negative contract award amounts totaling $8,382,707 in 2025. All 35 were revisions to contracts with an earlier positive original award, and none of the 56 original awards in the same year were negative. The city describes negative amounts as reductions in contract scope and cost. The records alone do not establish how much the city paid or whether each revision was authorized.
+
+| Department | Original awards with negative amounts | Revisions with negative amounts | Contracts with negative revisions | Total change (USD) | Negative revisions approved |
+| --- | ---: | ---: | ---: | ---: | --- |
+| Aviation | 0 of 35 | 8 of 139 | 6 | −$4,128,196.50 | Jan 23 to Nov 19, 2025 |
+| Transportation | 0 of 21 | 27 of 250 | 14 | −$4,254,510.50 | Jan 15 to Nov 28, 2025 |
+
+The comparison covers 445 rows with approval dates from January 1 through December 31, 2025 and department labels of Chicago Department of Aviation or Chicago Department of Transportation. Every selected row has a revision number and award amount. The test excludes other departments and rows outside the approval window, including rows without approval dates.
+
+The [city’s Contracts catalog](https://data.cityofchicago.org/d/rsxa-ify5) supplies the reporting convention. To test it, the replay classifies revision 0 as original, then checks each negative row against 23,145 positive award records across both departments’ published histories. A match requires the same department and contract number, a smaller revision number and an earlier approval date. All 35 negative rows have a match at revision 0. Using an earlier date and lower revision number avoids counting later or same-day changes as the original award. The replay does not compare the underlying revisions with signed amendments, master agreements or payment records.
+
+The four source queries and SHA-256 digests are in [inputs.lock](inputs.lock), in order of annual rows, annual count, positive history rows and positive history count. The replay checks each download against its pinned count. In the generated `reductions.csv`, read the public contract number, approval date and signed change for every negative row. Sum `change_usd` by department to reproduce the dollar totals. The dataset records award changes, so the totals measure reductions listed in these rows and exclude any positive revisions.
